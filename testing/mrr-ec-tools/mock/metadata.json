@@ -1,0 +1,24 @@
+{
+  "federation_entity": {
+    "organization_name": "OneID"
+  },
+  "openid_relying_party": {
+    "client_id": "https://oneid-mock.example.com",
+    "client_name": "OneID",
+    "client_registration_types": ["automatic"],
+    "jwks_uri": "https://keystore.sandbox.directory.access-dvs-register.service.gov.uk/4/3ff87522-6975-478a-bee4-b721e9cd33d0/application.jwks",
+    "logo_uri": "https://data.sandbox.directory.access-dvs-register.service.gov.uk/logos/placeholder-logo.png",
+    "organisation_company_register": "Companies House",
+    "organisation_country": "UK",
+    "organisation_id": "4",
+    "organisation_registration_number": "11800511",
+    "origin_uris": [],
+    "redirect_uris": ["https://oneid.uk/callback"],
+    "sector_identifier_uri": "https://keystore.sandbox.directory.access-dvs-register.service.gov.uk/4/3ff87522-6975-478a-bee4-b721e9cd33d0/redirect_uris.json",
+    "software_api_webhook_uri": [],
+    "software_flags": [],
+    "software_id": "3ff87522-6975-478a-bee4-b721e9cd33d0",
+    "software_version": "v1.0",
+    "subject_type": "public"
+  }
+}

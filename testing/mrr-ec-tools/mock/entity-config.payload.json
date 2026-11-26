@@ -1,0 +1,55 @@
+{
+  "iss": "https://oneid-mock.example.com",
+  "sub": "https://oneid-mock.example.com",
+  "iat": 1795613142,
+  "exp": 1795616742,
+  "jwks": {
+    "keys": [
+      {
+        "kty": "RSA",
+        "kid": "mock-federation-key-1",
+        "use": "sig",
+        "alg": "PS256",
+        "n": "mv40UFC1NbIL7Bj349aDuKTNPEITR2r1orDekBg7IM8MLIf54Fm_0u9PVxsDm_6tmaaaoLIfgSAZlimVhASf1wIwFgfW8n1Afiz3e8ewQNLFWR5n4oaMHXz25p2fp8UP7ljh_5x2CFVuywpoB2NLR0oZPknHZNer0K9GVrSjhKNiRJJ0RJbtkutMEBh5C6T5fk59djfc1aiZcZBE1Uk1Ayf4w9X5nktaj3pjFE8vHmzNLa3JiJlZjyy9Pbm1ksTTIQzufrApJA1VHIkN8OVx7h1TONkAWrtNPxbHXUG96eL4Edb1v4ePhD2ZPrmo5JCMRopZ6sHWb1JwdcSY_6_4rQ",
+        "e": "AQAB"
+      }
+    ]
+  },
+  "authority_hints": [
+    "https://authority.sandbox.directory.access-dvs-register.service.gov.uk/authority/43fb641e-268a-4026-afe2-e245391536ad"
+  ],
+  "metadata": {
+    "federation_entity": {
+      "organization_name": "OneID"
+    },
+    "openid_relying_party": {
+      "client_id": "https://oneid-mock.example.com",
+      "client_name": "OneID",
+      "client_registration_types": [
+        "automatic"
+      ],
+      "jwks_uri": "https://keystore.sandbox.directory.access-dvs-register.service.gov.uk/4/3ff87522-6975-478a-bee4-b721e9cd33d0/application.jwks",
+      "logo_uri": "https://data.sandbox.directory.access-dvs-register.service.gov.uk/logos/placeholder-logo.png",
+      "organisation_company_register": "Companies House",
+      "organisation_country": "UK",
+      "organisation_id": "4",
+      "organisation_registration_number": "11800511",
+      "origin_uris": [],
+      "redirect_uris": [
+        "https://oneid.uk/callback"
+      ],
+      "sector_identifier_uri": "https://keystore.sandbox.directory.access-dvs-register.service.gov.uk/4/3ff87522-6975-478a-bee4-b721e9cd33d0/redirect_uris.json",
+      "software_api_webhook_uri": [],
+      "software_flags": [],
+      "software_id": "3ff87522-6975-478a-bee4-b721e9cd33d0",
+      "software_version": "v1.0",
+      "subject_type": "public"
+    }
+  },
+  "trust_marks": [
+    {
+      "trust_mark_type": "https://trustmark.sandbox.directory.access-dvs-register.service.gov.uk/trustmark/6a43cb5c-8935-41af-93c1-9f208eacbe2f/DVS/dvs_m1a",
+      "trust_mark": "eyJhbGciOiJQUzI1NiIsImtpZCI6Im1yay02OGY1ZmM5YzhhZWQ0NmM2OWYxMWI0ODlkMTVlZTljMiIsInR5cCI6InRydXN0LW1hcmsrand0In0.<payload truncated>.<signature truncated>"
+    }
+  ]
+}
